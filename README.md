@@ -6,6 +6,8 @@
 
 ## Запуск
 
+[Открыть сайт на GitHub Pages](https://proxima145.github.io/kr3-responsive-shop/)
+
 Открой `index.html` в браузере или запусти проект через Live Server.
 
 ## Структура
